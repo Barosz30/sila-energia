@@ -5,7 +5,7 @@ const HIGHLIGHTS = [
   {
     icon: "1",
     title: "Kameralna atmosfera",
-    text: "Jedna z dwóch siłowni w Myszyńcu — bez tłoku, z indywidualnym podejściem.",
+    text: "Niewielka siłownia w Myszyńcu — bez tłoku, z indywidualnym podejściem.",
   },
   {
     icon: "2",
@@ -41,7 +41,7 @@ export function About() {
             </p>
             <p className="about__text">
               Stawiamy na przejrzyste karnety, treningi personalne oraz przyjazną,
-              estetyczną przestrzeń. Mieszkasz w {formatNearbyTownsList()} lub okolicy?
+              estetyczną przestrzeń. Mieszkasz w miejscowości {formatNearbyTownsList()} lub okolicy?
               Zapraszamy — po treningu możesz też odpocząć przy balii lub saunie.
             </p>
             <div className="about__highlight">
