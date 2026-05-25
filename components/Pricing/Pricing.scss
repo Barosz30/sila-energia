@@ -34,6 +34,7 @@
 
 .pricing__item--featured {
   padding-top: calc(var(--space-md) + 0.25rem);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
 
   &::before {
     content: "";
@@ -42,7 +43,6 @@
     top: 0;
     bottom: 0;
     width: 3px;
-    border-radius: var(--radius-md) 0 0 var(--radius-md);
     background: linear-gradient(
       180deg,
       var(--color-gold-light),
