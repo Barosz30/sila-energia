@@ -1,0 +1,71 @@
+@use "../../styles/mixins" as *;
+
+.about {
+  background: var(--color-bg-elevated);
+}
+
+.about__grid {
+  display: grid;
+  gap: var(--space-lg);
+
+  @media (min-width: 56rem) {
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: start;
+  }
+}
+
+.about__text {
+  color: var(--color-text-muted);
+}
+
+.about__highlight {
+  @include card-surface;
+  padding: var(--space-md);
+  border-left: 3px solid var(--color-wood);
+}
+
+.about__owner {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  color: var(--color-gold-light);
+  margin-bottom: var(--space-xs);
+}
+
+.about__list {
+  display: grid;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.about__item {
+  @include card-surface;
+  padding: var(--space-sm) var(--space-md);
+  display: flex;
+  gap: var(--space-sm);
+  align-items: flex-start;
+}
+
+.about__icon {
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(212, 175, 55, 0.15);
+  color: var(--color-gold);
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+.about__item-text strong {
+  display: block;
+  color: var(--color-text);
+  margin-bottom: 0.15rem;
+}
+
+.about__item-text span {
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+}

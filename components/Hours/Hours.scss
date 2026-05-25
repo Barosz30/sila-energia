@@ -1,0 +1,44 @@
+@use "../../styles/mixins" as *;
+
+.hours__wrap {
+  @include card-surface;
+  overflow: hidden;
+  max-width: 36rem;
+}
+
+.hours__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.hours__row {
+  border-bottom: 1px solid var(--color-border);
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.hours__day,
+.hours__time {
+  padding: 1rem 1.25rem;
+  text-align: left;
+}
+
+.hours__day {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text);
+  width: 45%;
+}
+
+.hours__time {
+  color: var(--color-gold-light);
+  font-weight: 600;
+}
+
+.hours__row--closed .hours__time {
+  color: var(--color-text-muted);
+  font-weight: 400;
+}

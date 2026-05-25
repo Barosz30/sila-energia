@@ -1,0 +1,86 @@
+@use "../../styles/mixins" as *;
+
+.contact {
+  background: var(--color-bg-elevated);
+}
+
+.contact__grid {
+  display: grid;
+  gap: var(--space-lg);
+
+  @media (min-width: 56rem) {
+    grid-template-columns: 1fr 1.2fr;
+    align-items: start;
+  }
+}
+
+.contact__card {
+  @include card-surface;
+  padding: var(--space-md);
+}
+
+.contact__list {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.contact__label {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 0.25rem;
+}
+
+.contact__value {
+  font-size: 1.125rem;
+  color: var(--color-text);
+  text-decoration: none;
+  @include focus-ring;
+}
+
+.contact__value--link:hover {
+  color: var(--color-gold-light);
+}
+
+.contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.contact__social {
+  display: flex;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+.contact__social-link {
+  @include card-surface;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  text-decoration: none;
+  color: var(--color-text-muted);
+  @include focus-ring;
+
+  &:hover {
+    color: var(--color-gold-light);
+    border-color: var(--color-gold);
+  }
+}
+
+.contact__map {
+  @include card-surface;
+  overflow: hidden;
+  padding: 0;
+  min-height: 20rem;
+}
+
+.contact__map-frame {
+  display: block;
+  width: 100%;
+  height: min(24rem, 60vh);
+  border: 0;
+}
