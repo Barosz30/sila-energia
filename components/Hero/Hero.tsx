@@ -8,7 +8,7 @@ export function Hero() {
       <div className="hero__bg" aria-hidden="true">
         <Image
           className="hero__bg-image"
-          src="/images/SilowniaInside.jpg"
+          src="/images/SilowniaInside.webp"
           alt=""
           fill
           priority
@@ -22,7 +22,7 @@ export function Hero() {
           <div className="hero__logo-wrap">
             <Image
               className="hero__logo"
-              src="/images/LogoSilownia.jpg"
+              src="/images/LogoSilownia.webp"
               alt={`Logo siłowni ${SITE.name}`}
               width={400}
               height={400}

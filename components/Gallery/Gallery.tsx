@@ -3,12 +3,12 @@ import "./Gallery.scss";
 
 const GALLERY_IMAGES = [
   {
-    src: "/images/SilowniaInside.jpg",
+    src: "/images/SilowniaInside.webp",
     alt: "Nowoczesna sala treningowa siłowni Siła Energia w Myszyńcu — strefa cardio i maszyn",
     caption: "Przestronna sala cardio i siłowej",
   },
   {
-    src: `/images/${encodeURIComponent("ławka.jpg")}`,
+    src: "/images/lawka.webp",
     alt: "Strefa wolnych ciężarów i ławki treningowej w siłowni Siła Energia Myszyniec",
     caption: "Strefa wolnych ciężarów",
   },

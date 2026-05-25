@@ -67,13 +67,14 @@ Na Vercel tego nie potrzeba.
 
 ## Zdjęcia
 
-Pliki w `public/images/`:
+Pliki w `public/images/` (WebP):
 
-- `LogoSilownia.jpg`
-- `SilowniaInside.jpg`
-- `ławka.jpg` (strefa wolnych ciężarów)
+- `LogoSilownia.webp`
+- `SilowniaInside.webp`
+- `lawka.webp` (strefa wolnych ciężarów)
+- `cennik.webp` (opcjonalnie pod sekcję cennika)
 
-Opcjonalnie skopiuj `ławka.jpg` jako `lawka.jpg` dla prostszych URL-i.
+Ponowna optymalizacja po dodaniu nowych zdjęć: `npm run optimize-images` (wymaga plików źródłowych JPG w tym folderze — patrz `scripts/optimize-images.mjs`).
 
 ## SEO
 

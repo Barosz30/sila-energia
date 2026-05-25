@@ -20,7 +20,7 @@ export function getLocalBusinessJsonLd() {
     description: SITE.description,
     url: getSiteUrl(),
     telephone: `+48${SITE.phoneHref.replace("+48", "")}`,
-    image: `${getSiteUrl()}/images/LogoSilownia.jpg`,
+    image: `${getSiteUrl()}/images/LogoSilownia.webp`,
     address: {
       "@type": "PostalAddress",
       streetAddress: SITE.address.street,

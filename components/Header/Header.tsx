@@ -17,7 +17,7 @@ export function Header() {
         <Link className="header__brand" href="/" onClick={closeMenu}>
           <Image
             className="header__logo"
-            src="/images/LogoSilownia.jpg"
+            src="/images/LogoSilownia.webp"
             alt=""
             width={56}
             height={56}

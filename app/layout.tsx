@@ -43,15 +43,15 @@ export const metadata: Metadata = {
     description: SITE.description,
     images: [
       {
-        url: "/images/LogoSilownia.jpg",
+        url: "/images/LogoSilownia.webp",
         width: 800,
         height: 800,
         alt: `Logo siłowni ${SITE.name} w Myszyńcu`,
       },
       {
-        url: "/images/SilowniaInside.jpg",
-        width: 1200,
-        height: 800,
+        url: "/images/SilowniaInside.webp",
+        width: 1920,
+        height: 1281,
         alt: `Sala treningowa ${SITE.name} Myszyniec`,
       },
     ],
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `Siłownia ${SITE.name} — Myszyniec i okolice`,
     description: SITE.description,
-    images: ["/images/SilowniaInside.jpg"],
+    images: ["/images/SilowniaInside.webp"],
   },
   robots: {
     index: true,
